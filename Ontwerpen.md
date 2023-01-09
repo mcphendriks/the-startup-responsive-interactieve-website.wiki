@@ -1,6 +1,5 @@
 In de ontwerpfase neem je ontwerpbeslissingen en zorg je dat je precies weet wat je moet gaan bouwen. In de ontwerpfase maak je (responsive) schetsen, wireframes en wireflows van het ontwerp dat je gaat maken.
 
-
 #### Interface inventory
 Doe een interface audit van het ontwerp dat je hebt gekregen, waarin je een gecategoriseerde opsomming maakt van de componenten waaruit jouw website is opgebouwd. Het resultaat van de audit is een interface inventory, een verzameling van alle atomen, moleculen en organismen van de interface die je gaat maken.
 
