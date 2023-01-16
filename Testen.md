@@ -16,6 +16,9 @@ Document control en voltooid. Geen fouten of waarschuwingen om weer te geven.
 
 ### Ligthouse audit Test
 
+<img width="400" alt="Screenshot 2023-01-16 at 11 27 50" src="https://user-images.githubusercontent.com/106346778/212714133-da1a4e46-e762-414d-a1c7-dbcb96e51572.png">
+
+
 ### Handmatige Test
 
 ### Color Contrast Test
