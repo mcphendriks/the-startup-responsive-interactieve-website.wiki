@@ -22,6 +22,8 @@ Document control en voltooid. Geen fouten of waarschuwingen om weer te geven.
 
 ### Wireflow Testing
 
-### Isues
+### Issues
+<img width="1307" alt="Screenshot 2023-01-16 at 06 24 00" src="https://user-images.githubusercontent.com/106346778/212655907-9c4e0467-7824-4d1f-a806-7e2da2929784.png">
+
 
 ### Sprint review
