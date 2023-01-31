@@ -4,7 +4,10 @@ In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voere
 Bikkelhart wil een redesign realiseren voor Vilans. De kennisorganisatie staat voor zorg en ondersteuning. Vilans werkt in verschillende projecten en programma’s aan het verbeteren van de langdurige zorg. Bikkelhart wil ons de kans geven om kennis op te doen binnen de front-end wereld en ons uitdagen om het re-design te realiseren.
 
 #### Interface inventory
-Doe een interface audit van het ontwerp dat je hebt gekregen, waarin je een gecategoriseerde opsomming maakt van de componenten waaruit jouw website is opgebouwd. Het resultaat van de audit is een interface inventory, een verzameling van alle atomen, moleculen en organismen van de interface die je gaat maken.
+In de interface audit creeër ik een gecategoriseerde opsomming van de componenten waaruit de website is opgebouwd. Het resultaat van de audit is een interface inventory, een verzameling van alle atomen, moleculen en organismen van de interface die ik gaat maken.
+
+![image](https://user-images.githubusercontent.com/106346778/215863212-e3d9b37a-7105-4b66-a6c0-5c0771692092.png)
+
 
 ### Briefing/Debriefing
 
